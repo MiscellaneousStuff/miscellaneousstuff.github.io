@@ -1,9 +1,9 @@
 ---
 layout: post
 comments: true
-title:  "Superhuman League of Legends AI by 2027 (Part 5 - Nanolol: Initial 5v5)"
-excerpt: "Now we train 5v5 agents on patch 16.19"
-date:   2026-11-30 00:00:00
+title:  "Superhuman League of Legends AI by 2027 (Part 5 - Patch 26.19: Initial 5v5)"
+excerpt: "Now we train 5v5 agents on patch 26.19"
+date:   2026-12-13 00:00:00
 tags: ["League of Legends", "Machine Learning", "Reinforcement Learning", "porting"]
 ---
 
